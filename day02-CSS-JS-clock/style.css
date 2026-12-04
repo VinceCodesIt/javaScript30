@@ -1,0 +1,57 @@
+body{
+    background-color: rgba(35, 32, 32, 0.926);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.clock{
+    border: 6px solid whitesmoke;
+    width: 60vh;
+    height: 60vh;
+    border-radius: 50%;
+    box-sizing: border-box;
+    position: relative;
+}
+.hand-second-hand{
+    position: absolute;
+    width: 48%;
+    height: 2px;
+    background-color: black;
+    top: 50%;
+    left: 50%;
+    transform-origin: left;
+    transform:translateY(-50%) rotate(270deg)  ;
+    border-radius: 20px;
+    box-sizing: border-box;
+    transition: all 0.05s;
+    transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+.hand-minute-hand{
+    position: absolute;
+    width: 40%;
+    height: 4px;
+    background-color: black;
+    top: 50%;
+    left: 50%;
+    transform-origin: left;
+    transform:translateY(-50%) rotate(270deg)   ;   
+    border-radius: 20px;
+    box-sizing: border-box;
+    transition: all 0.05s;
+    transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+.hand-hour-hand{
+    position: absolute;
+    width: 33%;
+    height: 6px;
+    background-color: black;
+    top: 50%;
+    left: 50%;
+    transform-origin: left;
+    transform: translateY(-50%) rotate(270deg) ;
+    border-radius: 20px;
+    box-sizing: border-box;
+    transition: all 0.05s;
+    transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
